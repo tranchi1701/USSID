@@ -2,12 +2,12 @@
 
 ---
 ## TABLE OF CONTENT
-- **[Team Info](#I.-Team-Info)**
-- **[Project Repo](#II.-Project-Repo)**
-- **[Project Description](#III.-Team-info)**
-- **[Dataset](#IV.-Dataset)**
-- **[Project Details](#VI.-Project-Details)**
-- **[References](#VII.-References)**
+- **[Team Info](#i.-team-info)**
+- **[Project Repo](#ii.-project-repo)**
+- **[Project Description](#iii.-project-description)**
+- **[Dataset](#iv.-dataset)**
+- **[Project Details](#v.-project-details)**
+- **[References](#vi.-references)**
 ---
 
 ## I. Team Info: 
