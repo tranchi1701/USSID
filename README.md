@@ -2,10 +2,15 @@
 
 ---
 ## TABLE OF CONTENT
-**I. [Team info](#I.-Team-info)**
+- **[Team Info](#I.-Team-Info)**
+- **[Project Repo](#II.-Project-Repo)**
+- **[Project Description](#III.-Team-info)**
+- **[Dataset](#IV.-Dataset)**
+- **[Project Details](#VI.-Project-Details)**
+- **[References](#VII.-References)**
 ---
 
-## I. Team info: 
+## I. Team Info: 
 1. Chi Vuong (temporary leader, as when I start the project I couldn't contact the other member).
 - Phone number: 325-895-6997
 - Email: cvuong@angelo.edu / tranchi1701@gmail.com (primary mail)
@@ -27,13 +32,13 @@ From a database management perspective, the project will focus on designing a no
 Ultimately, the project seeks to establish a structured and reusable database that supports efficient SQL queries, comparative socioeconomic analysis, and data visualization. It will demonstrate how relational database design and statistical analysis can be combined to investigate socioeconomic disparities in the United States.
 
 ## IV. Dataset: 
-### **Source 1 - Scholarly Article**
+### 1. **Source 1 - Scholarly Article**
 
 Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. *Applied Geography, 46*, 147–157. https://doi.org/10.1016/j.apgeog.2013.11.002
 
 This scholarly article investigates the causes and geographic patterns of statistical uncertainty in American Community Survey estimates. Its findings suggest that socioeconomic observations should not be stored or interpreted without considering their statistical reliability. For the proposed database, this research supports maintaining margins of error and measurement information associated with statistical observations.
 
-### **Source 2 - Authoritative Government Source**
+### 2. **Source 2 - Authoritative Government Source**
 
 U.S. Census Bureau. (n.d.). *Research and methodology.* https://www.census.gov/programs-surveys/acs/methodology.html
 
@@ -53,7 +58,7 @@ This governmental resource provides information about American Community Survey 
   * Regression analysis: to quantify the income–inequality relationship (this might be somewhat optional)
 
 
-### **Source 4 - Dataset 2**
+### 3. **Source 3 - Dataset 2**
 
 Name: (table 2) Households by Total Money Income, Race, and Hispanic Origin of Householder: 1967 to 2025
 
@@ -72,7 +77,7 @@ Mean–median gap analysis:  Examine income distribution skewness and whether th
 Correlation analysis: As stated, this is a part of a series of 12 tables. A correlation analysis can help us have an insightful view of the data given.
 
 
-### **Source 5 - Dataset 3**
+### 4. **Source 4 - Dataset 3**
 
 Name: (table 6) Selected Measures of Household Income Dispersion: 1967 to 2025
 
@@ -88,13 +93,13 @@ Time-series analysis: Determine how income inequality has changed over time usin
 Percentile ratio analysis: Compare high-income and low-income households using P90/P10, P90/P50, and P50/P10 ratios.
 Correlation analysis: Investigate relationships between the Gini coefficient, percentile ratios, and mean–median income gap (between table 2 and this table 6).
 
-### **Source 6 - Dataset 4**
+### 5. **Source 5 - Dataset 4**
 
 U.S. Census Bureau. (2024). *ACS 5-year data profiles* [Data set]. https://api.census.gov/data/2024/acs/acs5/profile.html
 
 This dataset provides socioeconomic information across U.S. geographic areas, including income, employment, education, and poverty indicators. It will serve as the principal data source for populating the proposed database. Its geographic identifiers, indicator variables, and statistical estimates will inform the design of the database's major data areas and relationships.
 
-## VI. Project details:
+## V. Project Details:
 
 The project will use four socioeconomic datasets to investigate income inequality across geographic areas, demographic groups, and time periods in the United States. The datasets will be cleaned, standardized, and integrated where their geographic identifiers, reporting periods, and statistical definitions are compatible. The analysis will focus on the relationship between income levels and inequality, the identification of socioeconomic patterns, and changes in income distribution over time.
 
@@ -120,7 +125,7 @@ The results will be presented through statistical summaries, visualizations, and
 
 The proposed tasks may be revised according to data availability, compatibility, and the machine learning techniques introduced in subsequent course assignments.
 
-## VII. References:
+## VI. References:
 
 Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. Applied Geography, 46, 147–157. [https://doi.org/10.1016/j.apgeog.2013.11.002](https://doi.org/10.1016/j.apgeog.2013.11.002?utm_source=chatgpt.com)
 
