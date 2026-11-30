@@ -1,13 +1,14 @@
 # USSID Project Proposal
 
 ---
-## TABLE OF CONTENT
-- **[Team Info](#i.-team-info)**
-- **[Project Repo](#ii.-project-repo)**
-- **[Project Description](#iii.-project-description)**
-- **[Dataset](#iv.-dataset)**
-- **[Project Details](#v.-project-details)**
-- **[References](#vi.-references)**
+## TABLE OF CONTENTS
+
+- [Team Info](#i-team-info)
+- [Project Repo](#ii-project-repo)
+- [Project Description](#iii-project-description)
+- [Dataset](#iv-dataset)
+- [Project Details](#v-project-details)
+- [References](#vi-references)
 ---
 
 ## I. Team Info: 
